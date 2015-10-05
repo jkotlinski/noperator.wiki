@@ -6,7 +6,7 @@ Would be cool to define some characters that can rotate left, right, up, down.
 
 ## PC Editor
 
-Make it possible to edit movies and add music easily, with sync.
+Make it possible to edit movies and add music easily, with sync. The editor should be able to export .d64 that is auto-started.
 
 ## Secondary Screen
 
