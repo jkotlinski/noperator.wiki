@@ -6,6 +6,8 @@ Make it possible to edit movies and add music easily, with sync. The editor shou
 
 The C64 should only be for making the animations! PC for doing the movie!
 
+Also make it possible to add simple effects (uppercase/lowercase?, swap characters, randomize...)
+
 Make it possible to merge animations
 
 Make it possible to have two animations "on top of" each other (one fg/one bg)
