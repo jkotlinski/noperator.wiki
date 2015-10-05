@@ -2,15 +2,15 @@
 
 ## Animated chars
 
-To make a character move right: F7, key
-To make a character move down: F7, F7, key
-To make a character move left: F7, F7, F7, key
-To make a character move up: F7, F7, F7, F7, key
-To make a character stop: F7, F7, F7, F7, F7, key
+* To make a character move right: F7, key
+* To make a character move down: F7, F7, key
+* To make a character move left: F7, F7, F7, key
+* To make a character move up: F7, F7, F7, F7, key
+* To make a character stop: F7, F7, F7, F7, F7, key
 
 ## PC Editor
 
-Make it possible to edit movies and add music easily, with sync. The editor should be able to export .d64 that is auto-started.
+Make it possible to edit movies and add music easily, with sync. The editor should be able to export .d64 that is auto-started. Also make it possible to add simple effects (uppercase/lowercase?)
 
 ## Secondary Screen
 
