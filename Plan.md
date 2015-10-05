@@ -2,7 +2,11 @@
 
 ## Animated chars
 
-Would be cool to define some characters that can rotate left, right, up, down.
+To make a character move right: F7, key
+To make a character move down: F7, F7, key
+To make a character move left: F7, F7, F7, key
+To make a character move up: F7, F7, F7, F7, key
+To make a character stop: F7, F7, F7, F7, F7, key
 
 ## PC Editor
 
