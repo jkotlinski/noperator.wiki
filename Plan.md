@@ -12,6 +12,10 @@
 
 Make it possible to edit movies and add music easily, with sync. The editor should be able to export .d64 that is auto-started. Also make it possible to add simple effects (uppercase/lowercase?)
 
+Make it possible to merge animations
+
+Make it possible to have two animations "on top of" each other (one fg/one bg)
+
 ## Custom cursor
 
 It's a bit nice https://www.youtube.com/watch?v=9NO7C2atD3s
