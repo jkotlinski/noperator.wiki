@@ -16,6 +16,10 @@ Make it possible to merge animations
 
 Make it possible to have two animations "on top of" each other (one fg/one bg)
 
+## Add keypress noise
+
+Could be nice to get a "prod" without adding a SID. Make it a bit tonal?!
+
 ## Custom cursor
 
 It's a bit nice https://www.youtube.com/watch?v=9NO7C2atD3s
