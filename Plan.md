@@ -18,7 +18,7 @@ Make it possible to have two animations "on top of" each other (one fg/one bg)
 
 ## Add keypress noise
 
-Could be nice to get a "prod" without adding a SID. Make it a bit tonal?!
+Could be nice to get a "prod" without adding a SID. Make it a bit tonal?! https://www.youtube.com/watch?v=MW1mIkJeqeo
 
 ## Custom cursor
 
