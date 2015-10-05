@@ -12,6 +12,10 @@
 
 Make it possible to edit movies and add music easily, with sync. The editor should be able to export .d64 that is auto-started. Also make it possible to add simple effects (uppercase/lowercase?)
 
+## Custom cursor
+
+It's a bit nice https://www.youtube.com/watch?v=9NO7C2atD3s
+
 ## Secondary Screen
 
 Would be nice to have a secondary screen that one can switch to, draw to and then copy-paste from. That could allow for frame-based animation.
