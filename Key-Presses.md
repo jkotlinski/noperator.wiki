@@ -10,6 +10,11 @@ Creates original animations (letter noperator style)
   * F4: bg color
   * F5, move cursor, F5: Copy region
   * F6: Paste 
+  * F7,char: rotate char up
+  * F7,F7,char: rotate char right
+  * F7,F7,F7,char: rotate char down
+  * F7,F7,F7,F7,char: rotate char left
+  * F7,F7,F7,F7,F7,char: stop rotating char
   * CLR/HOME: insert keyframe
   * run/stop: replay animation
   * shift+space: inverse space
