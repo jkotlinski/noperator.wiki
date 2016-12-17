@@ -1,13 +1,5 @@
 # High-level plan of what to do
 
-## Symmetry mode
-
-Auto-mirrors input around a vertical axis, that can be placed with precision of 4 pixels.
-
-## Char rotate speed
-
-Control speed of character rotation.
-
 ## PC Editor
 
 Make it possible to edit movies and add music easily, with sync. The editor should be able to export .d64 that is auto-started.
