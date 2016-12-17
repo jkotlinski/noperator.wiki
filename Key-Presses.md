@@ -10,11 +10,9 @@ Creates original animations (letter noperator style)
   * F4: bg color
   * F5, move cursor, F5: Copy region
   * F6: Paste 
-  * F7,char: rotate char up
-  * F7,F7,char: rotate char right
-  * F7,F7,F7,char: rotate char down
-  * F7,F7,F7,F7,char: rotate char left
-  * F7,F7,F7,F7,F7,char: stop rotating char
+  * F7, m: mirror characters vertically around cursor midpoint. Exit mirror mode by F7, m/M.
+  * F7, M: mirror characters vertically around cursor right edge. Exit mirror mode by F7, m/M.
+  * F7, cursor, 0-9, character: rotate character. 0-9 sets speed; 0 = off, 1 = fast, 9 = slow.
   * CLR/HOME: insert keyframe
   * run/stop: replay animation
   * shift+space: inverse space
