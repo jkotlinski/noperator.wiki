@@ -17,7 +17,6 @@ Creates original animations (letter noperator style)
   * run/stop: replay animation
   * shift+space: inverse space
   * Del: Delete (backspace)
-  * Inst: Insert keyframe
   * Move screen: Move cursor to border, wait, move again
 
 ## Keyframe Editor
